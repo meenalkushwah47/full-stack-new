@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Button</title>
+
+    <style>
+        :root {
+            --primary-color: blue;
+            --btn-width: 150px;
+            --btn-height: 50px;
+        }
+
+        button {
+            background-color: var(--primary-color);
+            color: white;
+            width: var(--btn-width);
+            height: var(--btn-height);
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        /* Mobile */
+        @media (max-width: 600px) {
+            :root {
+                --btn-width: 120px;
+                --btn-height: 40px;
+            }
+        }
+
+        /* Tablet */
+        @media (min-width: 601px) and (max-width: 1024px) {
+            :root {
+                --btn-width: 180px;
+                --btn-height: 50px;
+            }
+        }
+
+        /* Desktop */
+        @media (min-width: 1025px) {
+            :root {
+                --btn-width: 220px;
+                --btn-height: 60px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <button>Click Me</button>
+
+</body>
+</html>
