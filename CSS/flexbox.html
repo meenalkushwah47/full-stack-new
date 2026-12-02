@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    border: 2px solid black;
+}
+
+.container > div {
+    width: 25%;
+    height: 150px;
+    box-sizing: border-box;
+    border: 1px solid black;
+    text-align: center;
+    padding-top: 50px;
+    font-size: 25px;
+}
+
+.box1 { background-color: lightblue; }
+.box2 { background-color: lightpink; }
+.box3 { background-color: lightgreen; }
+.box4 { background-color: lightyellow; }
+
+.box5 {
+    width: 50% !important;
+    background-color: lightgray;
+}
+
+.box6 {
+    width: 50% !important;
+    background-color: lightcoral;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="box1">Box 1</div>
+    <div class="box2">Box 2</div>
+    <div class="box3">Box 3</div>
+    <div class="box4">Box 4</div>
+    <div class="box5">Box 5</div>
+    <div class="box6">Box 6</div>
+</div>
+
+</body>
+</html>

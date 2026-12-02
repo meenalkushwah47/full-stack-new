@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Cards</title>
+
+    <style>
+        body {
+            margin: 0;
+            background-color: #f2f2f2;
+            font-family: Arial;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 30px;
+            justify-content: center;
+        }
+
+        .card {
+            flex-grow: 1;
+            flex-shrink: 1;
+            flex-basis: 250px;
+            max-width: 300px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 2px 8px gray;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: contain;
+        }
+
+        .price {
+            font-size: 22px;
+            font-weight: bold;
+            color: green;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+        <img src="https://via.placeholder.com/250x180?text=Bluetooth+Speaker">
+        <h2>Bluetooth Speaker</h2>
+        <p>Wireless Portable Speaker</p>
+        <p class="price">₹999</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/250x180?text=Headphones">
+        <h2>Bluetooth Headphones</h2>
+        <p>Wireless Headphones</p>
+        <p class="price">₹1499</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/250x180?text=Smart+Watch">
+        <h2>Smart Watch</h2>
+        <p>Fitness Smart Watch</p>
+        <p class="price">₹1999</p>
+        <button>Buy Now</button>
+    </div>
+
+</div>
+
+</body>
+</html>
