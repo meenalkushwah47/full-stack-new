@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+body {
+    background: white;
+    color: black;
+}
+
+#dark {
+    display: none;
+}
+
+label {
+    background: black;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+#dark:checked ~ .page {
+    background: black;
+    color: white;
+    min-height: 100vh;
+}
+
+.page {
+    padding: 20px;
+    min-height: 100vh;
+}
+
+</style>
+</head>
+
+<body>
+
+<input type="checkbox" id="dark">
+
+<label for="dark">Dark Mode</label>
+
+<div class="page">
+    <h1>My Website</h1>
+    <p>Welcome to my website</p>
+</div>
+
+</body>
+</html>
